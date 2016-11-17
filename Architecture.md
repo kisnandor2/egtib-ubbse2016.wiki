@@ -3,11 +3,11 @@ The following document, with its diagram was created for the purpose of the Soft
 
 Our project will be a web application with the following components(it may change):
 * Client side: chrome browser(Javascript, JQuery, PaperJS, css3, Bootstrap, HighCharts)
-* Back-end - server side: Node.js(with Express module and Nunjucks template engine)
-The communication between these two will he http based for the webpages and Rest based for any information that will be displayed without reloading the webpage.
+* Back-end - server side: Node.js(with Express module and Nunjucks template engine)<br>
+The communication between these two will he http based for the webpages and Rest based for any information that will be displayed without reloading the webpage.<br>
 
-Missing: Communication diagram
-Missing: UML diagram
+Missing: Communication diagram<br>
+Missing: UML diagram<br>
 
 Big decisions during our work:<br>
 1. How do we want to realize this project(web, mobile, desktop, etc.): Web App<br>
