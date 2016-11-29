@@ -11,6 +11,7 @@ Communication diagram<br>
 [[images/Communication.png]]
 
 <br>UML diagram<br>
+[[images/Architecture.png]]
 
 Big decisions during our work:<br>
 1. How do we want to realize this project(web, mobile, desktop, etc.): Web App<br>
