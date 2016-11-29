@@ -7,8 +7,10 @@ Our project will be a web application with the following components(it may chang
 
 The communication between these two will he http based for the webpages and Rest based for any information that will be displayed without reloading the webpage.<br>
 
-Missing: Communication diagram<br>
-Missing: UML diagram<br>
+Communication diagram<br>
+[[images/Communication.png]]
+
+<br>UML diagram<br>
 
 Big decisions during our work:<br>
 1. How do we want to realize this project(web, mobile, desktop, etc.): Web App<br>
