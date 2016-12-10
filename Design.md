@@ -6,7 +6,7 @@ The following wiki page was created to document our projects design.
 * Middleware pattern(used by express)?? Nah, not really
 * Should we use Mixin(inheritance) pattern at AnimatableVoronoi?
 
-**Classes:**
+**Classes:**<br>
 Server: <br>
 1. App -> handles the http requests and dispatches them to the Routers<br>
 2. Router<<interface>> -> Managing all type of routers as one<br>
@@ -15,11 +15,13 @@ Server: <br>
 Client:<br>
 5. AnimatableVoronoi -> Class responsible to display the Voronoi diagram<br>
 Common:<br>
-6. VoronoiPaperJS -> Used by Voronoi and AnimatableVoronoi in order to compute the diagram<br>
+6. VoronoiPaperJS -> Used by Voronoi and AnimatableVoronoi in order to compute the diagram<br><br>
 
 **Class diagram**
 [[images/Design.jpg]]
 
-**Sequence diagram** of the simulation process -> Issue #18 (Voronoi - Animation): <br>
+<br>
+
+**Sequence diagram** of the **simulation process** -> Issue #18 (Voronoi - Animation): <br>
 As a user, I would like to see the mutation in an animated style.
 [[images/Simulation process.png]]
