@@ -12,12 +12,14 @@ Edit: 2016.12.12 There is no need to extend the base Voronoi class
 Server: <br>
 1. App -> handles the http requests and dispatches them to the Routers<br>
 2. Router<<interface>> -> Managing all type of routers as one<br>
-3. Voronoi -> Deals with the simulation stuff, also creating statistics<br>
+3. Voronoi -> Connects the Session, WebSocket and SimulatableVoronoi<br>
 4. Statistics -> Collecting all the results into one<br>
+5. SimulatableVoronoi -> Deals with the simulation stuff, also creating statistics<br>
+6. WebSocket -> Deals with the huge data transfer<br>
 Client:<br>
-5. AnimatableVoronoi -> Class responsible to display the Voronoi diagram<br>
+7. AnimatableVoronoi -> Class responsible to display the Voronoi diagram<br>
 Common:<br>
-6. VoronoiPaperJS -> Used by Voronoi and AnimatableVoronoi in order to compute the diagram<br><br>
+8. VoronoiPaperJS -> Used by Voronoi and AnimatableVoronoi in order to compute the diagram<br><br>
 
 **Class diagram**
 [[images/Design.jpg]]
